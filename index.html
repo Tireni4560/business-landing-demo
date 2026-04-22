@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Business Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">InnovateCorp Solutions</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero" class="hero">
+    <div class="overlay">
+      <h1>Transform Your Business with Innovative Solutions</h1>
+      <p>Empowering enterprises through cutting-edge technology, strategic consulting, and scalable growth strategies.</p>
+      <a href="#services" class="btn">Explore Our Services</a>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <i class="icon" aria-hidden="true">💼</i>
+        <h3>Strategic Consulting</h3>
+        <p>Expert guidance to optimize your business operations and achieve sustainable growth.</p>
+      </div>
+      <div class="card">
+        <i class="icon" aria-hidden="true">📈</i>
+        <h3>Digital Marketing</h3>
+        <p>Data-driven marketing strategies that increase visibility and drive conversions.</p>
+      </div>
+      <div class="card">
+        <i class="icon" aria-hidden="true">⚙️</i>
+        <h3>Process Automation</h3>
+        <p>Streamline workflows with intelligent automation solutions for efficiency.</p>
+      </div>
+      <div class="card">
+        <i class="icon" aria-hidden="true">🌍</i>
+        <h3>Global Expansion</h3>
+        <p>Navigate international markets with our expert localization and expansion services.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <h2>Why Choose Us</h2>
+    <div class="features-grid">
+      <div class="feature-card" data-animation="fade-in">
+        <div class="feature-icon" aria-hidden="true">🚀</div>
+        <h3>Fast Implementation</h3>
+        <p>Quick deployment of solutions with minimal disruption to your operations.</p>
+      </div>
+      <div class="feature-card" data-animation="slide-up">
+        <div class="feature-icon" aria-hidden="true">🔒</div>
+        <h3>Secure & Reliable</h3>
+        <p>Enterprise-grade security measures to protect your data and business.</p>
+      </div>
+      <div class="feature-card" data-animation="fade-in">
+        <div class="feature-icon" aria-hidden="true">📊</div>
+        <h3>Data-Driven Insights</h3>
+        <p>Make informed decisions with comprehensive analytics and reporting.</p>
+      </div>
+      <div class="feature-card" data-animation="slide-up">
+        <div class="feature-icon" aria-hidden="true">🤝</div>
+        <h3>24/7 Support</h3>
+        <p>Dedicated support team available around the clock for your needs.</p>
+      </div>
+      <div class="feature-card" data-animation="fade-in">
+        <div class="feature-icon" aria-hidden="true">💡</div>
+        <h3>Innovative Solutions</h3>
+        <p>Cutting-edge technologies tailored to your unique business challenges.</p>
+      </div>
+      <div class="feature-card" data-animation="slide-up">
+        <div class="feature-icon" aria-hidden="true">🎯</div>
+        <h3>Measurable Results</h3>
+        <p>Track progress with clear KPIs and ROI-focused strategies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="slider" role="region" aria-label="Client testimonials">
+      <button class="prev" aria-label="Previous testimonial">◀</button>
+      <div id="testimonial" aria-live="polite"></div>
+      <button class="next" aria-label="Next testimonial">▶</button>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Our Case Studies</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="consulting">Consulting</button>
+      <button class="filter-btn" data-filter="marketing">Marketing</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card" data-category="consulting">
+        <img src="https://picsum.photos/400/250?random=1" alt="Tech Startup Growth Project" loading="lazy">
+        <h3>Tech Startup Scaling</h3>
+        <p>Helped a SaaS company increase revenue by 300% through strategic consulting and market expansion.</p>
+        <span class="category">Consulting</span>
+      </div>
+      <div class="project-card" data-category="marketing">
+        <img src="https://picsum.photos/400/250?random=2" alt="E-commerce Marketing Campaign" loading="lazy">
+        <h3>E-commerce Boost</h3>
+        <p>Implemented digital marketing strategies that resulted in 150% increase in online sales.</p>
+        <span class="category">Marketing</span>
+      </div>
+      <div class="project-card" data-category="automation">
+        <img src="https://picsum.photos/400/250?random=3" alt="Manufacturing Process Automation" loading="lazy">
+        <h3>Manufacturing Efficiency</h3>
+        <p>Automated production lines, reducing operational costs by 40% and improving quality control.</p>
+        <span class="category">Automation</span>
+      </div>
+      <div class="project-card" data-category="consulting">
+        <img src="https://picsum.photos/400/250?random=4" alt="Retail Chain Expansion" loading="lazy">
+        <h3>Retail Expansion</h3>
+        <p>Guided a retail chain through successful international expansion into 5 new markets.</p>
+        <span class="category">Consulting</span>
+      </div>
+      <div class="project-card" data-category="marketing">
+        <img src="https://picsum.photos/400/250?random=5" alt="Brand Awareness Campaign" loading="lazy">
+        <h3>Brand Transformation</h3>
+        <p>Complete brand overhaul and marketing campaign that increased brand recognition by 200%.</p>
+        <span class="category">Marketing</span>
+      </div>
+      <div class="project-card" data-category="automation">
+        <img src="https://picsum.photos/400/250?random=6" alt="Financial Services Automation" loading="lazy">
+        <h3>Financial Services</h3>
+        <p>Automated compliance and reporting processes, saving 25 hours per week in manual tasks.</p>
+        <span class="category">Automation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" role="form" aria-label="Contact form">
+      <input type="text" id="name" placeholder="Your Name" required aria-label="Full name">
+      <input type="email" id="email" placeholder="Your Email" required aria-label="Email address">
+      <textarea id="message" placeholder="Your Message" required aria-label="Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage" role="alert" aria-live="polite"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Daniel Adeleye. All rights reserved.</p>
+    <div class="socials">
+      <a href="#" aria-label="LinkedIn">LinkedIn</a> |
+      <a href="#" aria-label="Twitter">Twitter</a> |
+      <a href="#" aria-label="GitHub">GitHub</a>
+    </div>
+  </footer>
+
+
+  <!-- Success Modal -->
+  <div id="modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-content">
+      <span class="close" aria-label="Close modal">&times;</span>
+      <p id="modal-title">Thank you for contacting us! We'll reply soon.</p>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
