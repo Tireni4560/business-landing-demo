@@ -3,187 +3,204 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modern Business Landing Page</title>
+  <meta name="description" content="Northstar helps growth-stage companies remove operational friction, improve execution, and scale with confidence.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Northstar — Turn operational friction into scalable growth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="logo">InnovateCorp Solutions</div>
-    <ul class="nav-links">
-      <li><a href="#hero">Home</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#features">Features</a></li>
-      <li><a href="#testimonials">Testimonials</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
-  </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Hero Section -->
-  <header id="hero" class="hero">
-    <div class="overlay">
-      <h1>Transform Your Business with Innovative Solutions</h1>
-      <p>Empowering enterprises through cutting-edge technology, strategic consulting, and scalable growth strategies.</p>
-      <a href="#services" class="btn">Explore Our Services</a>
+  <header class="site-header" id="home">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Northstar home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.2 10.8L30 16l-10.8 3.2L16 30l-3.2-10.8L2 16l10.8-3.2L16 2Z"/><circle cx="16" cy="16" r="3.4"/></svg>
+        <span>Northstar</span>
+      </a>
+      <div class="nav__desktop">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#cases">Case studies</a>
+        <a href="#resources">Resources</a>
+      </div>
+      <div class="nav__actions">
+        <a class="nav__contact" href="#contact">Contact</a>
+        <a class="button button--primary button--small" href="#contact">Book a strategy call <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#cases">Case studies</a><a href="#resources">Resources</a><a href="#contact">Contact</a>
+        <a class="button button--primary" href="#contact">Book a strategy call</a>
+      </div>
     </div>
   </header>
 
-  <!-- Services -->
-  <section id="services" class="services">
-    <h2>Our Services</h2>
-    <div class="grid">
-      <div class="card">
-        <i class="icon" aria-hidden="true">💼</i>
-        <h3>Strategic Consulting</h3>
-        <p>Expert guidance to optimize your business operations and achieve sustainable growth.</p>
-      </div>
-      <div class="card">
-        <i class="icon" aria-hidden="true">📈</i>
-        <h3>Digital Marketing</h3>
-        <p>Data-driven marketing strategies that increase visibility and drive conversions.</p>
-      </div>
-      <div class="card">
-        <i class="icon" aria-hidden="true">⚙️</i>
-        <h3>Process Automation</h3>
-        <p>Streamline workflows with intelligent automation solutions for efficiency.</p>
-      </div>
-      <div class="card">
-        <i class="icon" aria-hidden="true">🌍</i>
-        <h3>Global Expansion</h3>
-        <p>Navigate international markets with our expert localization and expansion services.</p>
-      </div>
-    </div>
-  </section>
+  <main id="main">
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="eyebrow eyebrow--light"><span></span> Operations strategy for growth-stage companies</div>
+          <h1>Turn operational friction into <em>scalable growth.</em></h1>
+          <p class="hero__lede">We redesign the systems, workflows, and decisions behind your business—so your teams move faster, margins improve, and growth stops creating chaos.</p>
+          <div class="hero__actions">
+            <a class="button button--accent" href="#contact">Book a strategy call <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link--light" href="#cases">See client results <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero__proof">
+            <div class="avatar-stack" aria-hidden="true"><span>AK</span><span>JM</span><span>SL</span><span>+</span></div>
+            <p><strong>4.9/5 client satisfaction</strong><br>Across 60+ transformation programs</p>
+          </div>
+        </div>
 
-  <!-- Features -->
-  <section id="features" class="features">
-    <h2>Why Choose Us</h2>
-    <div class="features-grid">
-      <div class="feature-card" data-animation="fade-in">
-        <div class="feature-icon" aria-hidden="true">🚀</div>
-        <h3>Fast Implementation</h3>
-        <p>Quick deployment of solutions with minimal disruption to your operations.</p>
+        <div class="hero-visual reveal" aria-label="Operational performance overview">
+          <div class="visual-header">
+            <div><span class="visual-label">EXECUTIVE OVERVIEW</span><h2>Operational health</h2></div>
+            <span class="status"><i></i> Live</span>
+          </div>
+          <div class="score-row">
+            <div><span>Efficiency score</span><strong>87<span>/100</span></strong></div>
+            <div class="score-change">↑ 18.4% <small>vs. baseline</small></div>
+          </div>
+          <div class="chart" aria-hidden="true">
+            <div class="chart-grid"></div>
+            <svg viewBox="0 0 500 150" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#56d6b3" stop-opacity=".3"/><stop offset="1" stop-color="#56d6b3" stop-opacity="0"/></linearGradient></defs><path class="chart-area" d="M0 132 C55 126 58 106 105 112 S170 91 210 96 S275 64 318 72 S375 47 408 52 S462 20 500 12 L500 150 L0 150Z"/><path class="chart-line" d="M0 132 C55 126 58 106 105 112 S170 91 210 96 S275 64 318 72 S375 47 408 52 S462 20 500 12"/></svg>
+            <div class="chart-months"><span>JAN</span><span>MAR</span><span>MAY</span><span>JUL</span><span>SEP</span><span>NOV</span></div>
+          </div>
+          <div class="metric-grid">
+            <div><span class="metric-icon">↗</span><p>Throughput</p><strong>+32%</strong></div>
+            <div><span class="metric-icon">◷</span><p>Cycle time</p><strong>−41%</strong></div>
+            <div><span class="metric-icon">◎</span><p>Forecast accuracy</p><strong>94%</strong></div>
+          </div>
+          <div class="insight"><span>✦</span><p><strong>Northstar insight</strong>Automating intake could recover 21 team hours every week.</p><button type="button" aria-label="Open insight">→</button></div>
+        </div>
       </div>
-      <div class="feature-card" data-animation="slide-up">
-        <div class="feature-icon" aria-hidden="true">🔒</div>
-        <h3>Secure & Reliable</h3>
-        <p>Enterprise-grade security measures to protect your data and business.</p>
+      <div class="container trusted reveal">
+        <p>TRUSTED BY OPERATORS AT</p>
+        <div class="logo-cloud"><span>VELOCITY</span><span>arcstone</span><span>MONUMENT</span><span>OAK & CO.</span><span>APERTURE</span><span>northline</span></div>
       </div>
-      <div class="feature-card" data-animation="fade-in">
-        <div class="feature-icon" aria-hidden="true">📊</div>
-        <h3>Data-Driven Insights</h3>
-        <p>Make informed decisions with comprehensive analytics and reporting.</p>
-      </div>
-      <div class="feature-card" data-animation="slide-up">
-        <div class="feature-icon" aria-hidden="true">🤝</div>
-        <h3>24/7 Support</h3>
-        <p>Dedicated support team available around the clock for your needs.</p>
-      </div>
-      <div class="feature-card" data-animation="fade-in">
-        <div class="feature-icon" aria-hidden="true">💡</div>
-        <h3>Innovative Solutions</h3>
-        <p>Cutting-edge technologies tailored to your unique business challenges.</p>
-      </div>
-      <div class="feature-card" data-animation="slide-up">
-        <div class="feature-icon" aria-hidden="true">🎯</div>
-        <h3>Measurable Results</h3>
-        <p>Track progress with clear KPIs and ROI-focused strategies.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Testimonials -->
-  <section id="testimonials" class="testimonials">
-    <h2>What Our Clients Say</h2>
-    <div class="slider" role="region" aria-label="Client testimonials">
-      <button class="prev" aria-label="Previous testimonial">◀</button>
-      <div id="testimonial" aria-live="polite"></div>
-      <button class="next" aria-label="Next testimonial">▶</button>
-    </div>
-  </section>
+    <section class="section problems" id="about">
+      <div class="container">
+        <div class="section-heading split-heading reveal">
+          <div><div class="eyebrow"><span></span> The hidden cost of growth</div><h2>Your business is growing.<br><em>Your operating model isn't.</em></h2></div>
+          <p>What worked at 20 people quietly breaks at 100. We help leadership teams find the friction before it becomes the ceiling.</p>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card reveal"><span class="number">01</span><div class="line-icon">⌁</div><h3>Execution has slowed down</h3><p>Decisions cross too many desks. Projects stall between functions. Your strongest people spend their time chasing alignment.</p><span class="cost">The cost: lost speed</span></article>
+          <article class="problem-card reveal"><span class="number">02</span><div class="line-icon">⌘</div><h3>Manual work is multiplying</h3><p>Spreadsheets and workarounds are holding together processes that should have become reliable systems months ago.</p><span class="cost">The cost: shrinking margin</span></article>
+          <article class="problem-card reveal"><span class="number">03</span><div class="line-icon">⌗</div><h3>No one trusts the data</h3><p>Teams report different numbers. Leadership debates the source instead of deciding what to do next.</p><span class="cost">The cost: unclear decisions</span></article>
+          <article class="problem-card reveal"><span class="number">04</span><div class="line-icon">◎</div><h3>Growth depends on heroes</h3><p>Critical knowledge lives in people's heads. Outcomes depend on who is in the room, not on a repeatable way of working.</p><span class="cost">The cost: fragile growth</span></article>
+        </div>
+      </div>
+    </section>
 
-  <!-- Projects -->
-  <section id="projects" class="projects">
-    <h2>Our Case Studies</h2>
-    <div class="filter-buttons">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="consulting">Consulting</button>
-      <button class="filter-btn" data-filter="marketing">Marketing</button>
-      <button class="filter-btn" data-filter="automation">Automation</button>
-    </div>
-    <div class="projects-grid">
-      <div class="project-card" data-category="consulting">
-        <img src="https://picsum.photos/400/250?random=1" alt="Tech Startup Growth Project" loading="lazy">
-        <h3>Tech Startup Scaling</h3>
-        <p>Helped a SaaS company increase revenue by 300% through strategic consulting and market expansion.</p>
-        <span class="category">Consulting</span>
+    <section class="section process" id="services">
+      <div class="container">
+        <div class="section-heading centered reveal"><div class="eyebrow"><span></span> Our approach</div><h2>From complexity to clarity—<em>in four moves.</em></h2><p>No one-size-fits-all playbook. We work inside your business, build around your reality, and transfer the capability to your team.</p></div>
+        <div class="process-line reveal" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="process-grid">
+          <article class="process-step reveal"><div class="step-number">01</div><span class="step-time">WEEKS 1–2</span><h3>Diagnose</h3><p>We map how work actually moves, interview the people closest to it, and quantify the friction.</p><ul><li>Operating model audit</li><li>Leadership alignment</li><li>Opportunity baseline</li></ul></article>
+          <article class="process-step reveal"><div class="step-number">02</div><span class="step-time">WEEKS 2–4</span><h3>Design</h3><p>We create the future-state system: ownership, workflows, decision rights, and the metrics that matter.</p><ul><li>Prioritized roadmap</li><li>Process architecture</li><li>Success measures</li></ul></article>
+          <article class="process-step reveal"><div class="step-number">03</div><span class="step-time">WEEKS 4–12</span><h3>Implement</h3><p>We build alongside your team, introduce fit-for-purpose tools, and make adoption part of delivery.</p><ul><li>Workflow deployment</li><li>Systems integration</li><li>Team enablement</li></ul></article>
+          <article class="process-step reveal"><div class="step-number">04</div><span class="step-time">ONGOING</span><h3>Optimize</h3><p>We measure the change, refine what is not working, and equip your leaders to keep improving.</p><ul><li>Performance reviews</li><li>Continuous improvement</li><li>Capability transfer</li></ul></article>
+        </div>
       </div>
-      <div class="project-card" data-category="marketing">
-        <img src="https://picsum.photos/400/250?random=2" alt="E-commerce Marketing Campaign" loading="lazy">
-        <h3>E-commerce Boost</h3>
-        <p>Implemented digital marketing strategies that resulted in 150% increase in online sales.</p>
-        <span class="category">Marketing</span>
-      </div>
-      <div class="project-card" data-category="automation">
-        <img src="https://picsum.photos/400/250?random=3" alt="Manufacturing Process Automation" loading="lazy">
-        <h3>Manufacturing Efficiency</h3>
-        <p>Automated production lines, reducing operational costs by 40% and improving quality control.</p>
-        <span class="category">Automation</span>
-      </div>
-      <div class="project-card" data-category="consulting">
-        <img src="https://picsum.photos/400/250?random=4" alt="Retail Chain Expansion" loading="lazy">
-        <h3>Retail Expansion</h3>
-        <p>Guided a retail chain through successful international expansion into 5 new markets.</p>
-        <span class="category">Consulting</span>
-      </div>
-      <div class="project-card" data-category="marketing">
-        <img src="https://picsum.photos/400/250?random=5" alt="Brand Awareness Campaign" loading="lazy">
-        <h3>Brand Transformation</h3>
-        <p>Complete brand overhaul and marketing campaign that increased brand recognition by 200%.</p>
-        <span class="category">Marketing</span>
-      </div>
-      <div class="project-card" data-category="automation">
-        <img src="https://picsum.photos/400/250?random=6" alt="Financial Services Automation" loading="lazy">
-        <h3>Financial Services</h3>
-        <p>Automated compliance and reporting processes, saving 25 hours per week in manual tasks.</p>
-        <span class="category">Automation</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <form id="contactForm" role="form" aria-label="Contact form">
-      <input type="text" id="name" placeholder="Your Name" required aria-label="Full name">
-      <input type="email" id="email" placeholder="Your Email" required aria-label="Email address">
-      <textarea id="message" placeholder="Your Message" required aria-label="Message"></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-    <p id="formMessage" role="alert" aria-live="polite"></p>
-  </section>
+    <section class="section capabilities">
+      <div class="container capabilities__grid">
+        <div class="capabilities__intro reveal"><div class="eyebrow"><span></span> What changes</div><h2>Better systems.<br><em>Stronger business.</em></h2><p>We focus on the operating capabilities that translate strategy into consistent, measurable performance.</p><a class="text-link" href="#contact">Explore how we can help <span>→</span></a></div>
+        <div class="benefit-grid">
+          <article class="benefit reveal"><span>↗</span><div><h3>Faster execution</h3><p>Clear ownership and simpler handoffs move priorities from decision to delivery.</p></div></article>
+          <article class="benefit reveal"><span>◫</span><div><h3>Scalable workflows</h3><p>Repeatable processes replace manual work without adding unnecessary complexity.</p></div></article>
+          <article class="benefit reveal"><span>◎</span><div><h3>Decision-ready data</h3><p>One operating view gives leaders the confidence to act earlier and allocate better.</p></div></article>
+          <article class="benefit reveal"><span>◇</span><div><h3>Accountable teams</h3><p>Decision rights and meaningful measures make ownership visible at every level.</p></div></article>
+          <article class="benefit reveal"><span>⌁</span><div><h3>Healthier margins</h3><p>Less rework, tighter resource planning, and smarter automation protect profitability.</p></div></article>
+          <article class="benefit reveal"><span>∞</span><div><h3>Durable capability</h3><p>Your team leaves with the tools and habits to improve long after the engagement.</p></div></article>
+        </div>
+      </div>
+    </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 Daniel Adeleye. All rights reserved.</p>
-    <div class="socials">
-      <a href="#" aria-label="LinkedIn">LinkedIn</a> |
-      <a href="#" aria-label="Twitter">Twitter</a> |
-      <a href="#" aria-label="GitHub">GitHub</a>
+    <section class="section cases" id="cases">
+      <div class="container">
+        <div class="section-heading split-heading reveal"><div><div class="eyebrow eyebrow--light"><span></span> Selected client outcomes</div><h2>Results that show up<br><em>in the business.</em></h2></div><p>We define value before the work begins and measure it long after launch.</p></div>
+        <div class="case-feature reveal">
+          <div class="case-feature__story"><span class="case-tag">B2B SOFTWARE · 180 EMPLOYEES</span><h3>Rebuilding the revenue engine for the next stage of growth.</h3><p>A fast-growing software company had hit an execution wall: unclear handoffs, unreliable forecasting, and a sales cycle moving in the wrong direction.</p><blockquote>“Northstar gave us more than a new process. They gave our leadership team a shared way to run the business.”</blockquote><div class="case-person"><span>MR</span><p><strong>Maya Reynolds</strong>Chief Operating Officer</p></div></div>
+          <div class="case-feature__results"><p>12-MONTH IMPACT</p><div><strong>38%</strong><span>faster sales cycle</span></div><div><strong>+22%</strong><span>revenue per rep</span></div><div><strong>96%</strong><span>forecast accuracy</span></div><a href="#contact">Read the case study <span>→</span></a></div>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal"><span>PROFESSIONAL SERVICES</span><h3>From founder-dependent to a scalable delivery model.</h3><div><strong>31%</strong><p>increase in project margin</p></div><a href="#contact" aria-label="View professional services result">→</a></article>
+          <article class="case-card reveal"><span>INDUSTRIAL TECHNOLOGY</span><h3>One operating system across three regional teams.</h3><div><strong>42%</strong><p>reduction in cycle time</p></div><a href="#contact" aria-label="View industrial technology result">→</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-heading centered reveal"><div class="eyebrow"><span></span> What clients say</div><h2>Trusted where the work<br><em>gets complicated.</em></h2></div>
+        <div class="testimonial-grid">
+          <figure class="quote-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“They understood the realities of our business within weeks. The result was practical, adopted, and delivering value before the engagement even ended.”</blockquote><figcaption><span>DT</span><p><strong>Daniel Torres</strong>CEO, Arcstone Group</p></figcaption></figure>
+          <figure class="quote-card quote-card--featured reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Northstar brought the structure we needed without slowing us down. We finally have clear accountability and a leadership rhythm that scales.”</blockquote><figcaption><span>LP</span><p><strong>Leila Patel</strong>VP Operations, Velocity</p></figcaption></figure>
+          <figure class="quote-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The difference is their ability to connect strategy to daily behavior. Our teams know what matters, why it matters, and how to move it forward.”</blockquote><figcaption><span>JW</span><p><strong>James Wu</strong>President, Northline</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resources" id="resources">
+      <div class="container resource-banner reveal">
+        <div><div class="eyebrow"><span></span> Executive field guide</div><h2>Is operational friction<br><em>slowing your growth?</em></h2><p>Use our 12-point diagnostic to identify the bottlenecks costing your business speed, margin, and focus.</p><a class="button button--primary" href="#contact">Get the free diagnostic <span>↓</span></a></div>
+        <div class="report-cover" aria-label="The Growth Friction Index report cover"><span>NORTHSTAR / FIELD GUIDE 01</span><div class="report-mark">✦</div><h3>The Growth<br>Friction Index</h3><p>12 signals your operating model is holding you back.</p><small>2026 EDITION</small></div>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal"><div class="eyebrow"><span></span> Common questions</div><h2>What leaders<br><em>want to know.</em></h2><p>Have a question we have not covered?</p><a class="text-link" href="#contact">Talk to our team <span>→</span></a></div>
+        <div class="faq-list reveal">
+          <details><summary>What kinds of companies do you work with?<span></span></summary><p>We typically partner with B2B companies between 50 and 1,000 employees that are growing, transforming, or preparing for their next stage.</p></details>
+          <details><summary>How long does an engagement take?<span></span></summary><p>Most focused transformations run for 10–16 weeks. Larger operating-model programs may run in phases over six to twelve months.</p></details>
+          <details><summary>Will you work with our existing systems?<span></span></summary><p>Yes. We start with business needs, then improve the systems you already have before recommending new technology.</p></details>
+          <details><summary>How involved does our team need to be?<span></span></summary><p>We ask leaders to sponsor the work and involve the people closest to each process. We do the heavy lifting while building internal ownership.</p></details>
+          <details><summary>How do you measure success?<span></span></summary><p>Every engagement begins with a quantified baseline and agreed outcomes—such as cycle time, margin, capacity, forecast accuracy, or customer retention.</p></details>
+          <details><summary>How is pricing structured?<span></span></summary><p>Pricing is fixed by scope and expected outcomes, not open-ended hours. After discovery, you receive a clear proposal with phases, deliverables, and investment.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__content reveal"><div class="eyebrow eyebrow--light"><span></span> Start a conversation</div><h2>Ready to remove<br><em>what's holding you back?</em></h2><p>Book a 30-minute strategy call. We'll discuss where the friction is showing up, what it may be costing you, and whether we're the right partner to help.</p><ul><li><span>✓</span> A focused conversation with a senior advisor</li><li><span>✓</span> Initial perspective on your biggest constraint</li><li><span>✓</span> No pitch deck. No pressure. No obligation.</li></ul><div class="contact__direct"><span>Prefer email?</span><a href="mailto:hello@northstar.co">hello@northstar.co →</a></div></div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-heading"><h3>Book your strategy call</h3><p>Tell us a little about your business.</p></div>
+          <div class="form-row"><label>First name<input name="firstName" type="text" autocomplete="given-name" required placeholder="Alex"></label><label>Last name<input name="lastName" type="text" autocomplete="family-name" required placeholder="Morgan"></label></div>
+          <label>Work email<input name="email" type="email" autocomplete="email" required placeholder="alex@company.com"></label>
+          <label>Company<input name="company" type="text" autocomplete="organization" required placeholder="Company name"></label>
+          <label>What's the biggest operational challenge right now?<textarea name="challenge" rows="3" required placeholder="A few sentences will help us prepare..."></textarea></label>
+          <button class="button button--accent button--full" type="submit">Request a strategy call <span>↗</span></button>
+          <p class="form-note">By submitting, you agree to our privacy policy. We respond within one business day.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand"><a class="brand brand--light" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.2 10.8L30 16l-10.8 3.2L16 30l-3.2-10.8L2 16l10.8-3.2L16 2Z"/><circle cx="16" cy="16" r="3.4"/></svg><span>Northstar</span></a><p>Operations strategy for<br>businesses built to grow.</p></div>
+      <div class="footer__links"><div><h3>Company</h3><a href="#about">About</a><a href="#cases">Case studies</a><a href="#contact">Careers</a><a href="#contact">Contact</a></div><div><h3>Expertise</h3><a href="#services">Operating model</a><a href="#services">Process design</a><a href="#services">Performance systems</a><a href="#services">Change enablement</a></div><div><h3>Resources</h3><a href="#resources">Insights</a><a href="#resources">Field guides</a><a href="#resources">Newsletter</a><a href="#resources">Events</a></div></div>
+      <div class="footer__newsletter"><h3>The Northstar Brief</h3><p>Practical ideas for leaders building<br>better operating companies.</p><form id="newsletterForm"><label class="sr-only" for="newsletterEmail">Work email</label><input id="newsletterEmail" type="email" required placeholder="Work email"><button type="submit" aria-label="Subscribe">→</button></form><span id="newsletterStatus" role="status"></span></div>
     </div>
+    <div class="container footer__bottom"><p>© 2026 Northstar Advisory. All rights reserved.</p><div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">LinkedIn</a></div></div>
   </footer>
-
-
-  <!-- Success Modal -->
-  <div id="modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
-    <div class="modal-content">
-      <span class="close" aria-label="Close modal">&times;</span>
-      <p id="modal-title">Thank you for contacting us! We'll reply soon.</p>
-    </div>
-  </div>
-
   <script src="index.js"></script>
 </body>
 </html>
